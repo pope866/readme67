@@ -1,6 +1,5 @@
 <!-- ═══════════════════════════════════════════════════════════════════════
      DECORATED README — Software Development Portfolio
-     Replace all [PLACEHOLDERS] before committing.
      ═══════════════════════════════════════════════════════════════════════ -->
 
 <!-- ░░░ HERO BANNER ░░░ -->
@@ -39,24 +38,25 @@ I care about clean code, automated testing, and reliable delivery. I'm comfortab
 
 ## 🧰 Tech Stack
 
-<table align="center">
-  <tr>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/python-icon.svg" width="48" height="48" alt="Python" /><br><sub><b>Python</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/java-icon.svg" width="48" height="48" alt="Java" /><br><sub><b>Java</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/js-icon.svg" width="48" height="48" alt="JavaScript" /><br><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/ts-icon.svg" width="48" height="48" alt="TypeScript" /><br><sub><b>TypeScript</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="48" height="48" alt="C#" /><br><sub><b>C#</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="48" height="48" alt="SQL" /><br><sub><b>SQL</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/react-icon.svg" width="48" height="48" alt="React" /><br><sub><b>React</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/nginx-icon.svg" width="48" height="48" alt="Node" /><br><sub><b>Node.js</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/django-icon.svg" width="48" height="48" alt="Django" /><br><sub><b>Django</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/spring-icon.svg" width="48" height="48" alt="Spring" /><br><sub><b>Spring Boot</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/docker-icon.svg" width="48" height="48" alt="Docker" /><br><sub><b>Docker</b></sub></td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/aws-icon.svg" width="48" height="48" alt="AWS" /><br><sub><b>AWS</b></sub></td>
-  </tr>
-</table>
+<p align="center">
+  <!-- Languages -->
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+<p align="center">
+  <!-- Frameworks & Tools -->
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+</p>
 
 <br>
 
@@ -140,12 +140,12 @@ I care about clean code, automated testing, and reliable delivery. I'm comfortab
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=667EEA&icon_color=764BA2&text_color=ffffff" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=667EEA&text_color=ffffff" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Dev-Pope&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=667EEA&icon_color=764BA2&text_color=ffffff" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Pope&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=667EEA&text_color=ffffff" height="180" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical&hide_border=true&background=0D1117&stroke=667EEA&ring=764BA2&fire=F093FB&currStreakLabel=ffffff" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dev-Pope&theme=radical&hide_border=true&background=0D1117&stroke=667EEA&ring=764BA2&fire=F093FB&currStreakLabel=ffffff" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" />
