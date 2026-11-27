@@ -5,7 +5,7 @@
 
 <!-- ░░░ HERO BANNER ░░░ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=220&section=header&text=Your%20Name&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Data%20Analyst%20%7C%20Nairobi%2C%20Kenya&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=220&section=header&text=Dev%2Pope&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Data%20Analyst%20%7C%20Nairobi%2C%20Kenya&descAlignY=58&descSize=18" width="100%" />
 </p>
 
 <!-- ░░░ TYPING ANIMATION ░░░ -->
